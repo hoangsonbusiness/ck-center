@@ -1,0 +1,8 @@
+{
+  "name": "CoolKid English Center",
+  "description": "Website trung tâm tiếng Anh CoolKid tại Đà Nẵng",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
